@@ -1,0 +1,1 @@
+module.exports = { environment: 'uat', apiUrl: 'https://uat.api.example.com' };
